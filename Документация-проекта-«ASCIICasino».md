@@ -1,5 +1,4 @@
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -10,21 +9,11 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Generator content="Microsoft Word 15">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
-href="file:///C:/Users/Artya/AppData/Local/Packages/oice_16_974fa576_32c1d314_23e8/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
-<link rel=Edit-Time-Data
-href="file:///C:/Users/Artya/AppData/Local/Packages/oice_16_974fa576_32c1d314_23e8/AC/Temp/msohtmlclip1/01/clip_editdata.mso">
-<!--[if !mso]>
-<style>
-v\:* {behavior:url(#default#VML);}
-o\:* {behavior:url(#default#VML);}
-w\:* {behavior:url(#default#VML);}
-.shape {behavior:url(#default#VML);}
-</style>
-<![endif]-->
+href="file:///C:/Users/Artya/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <link rel=themeData
-href="file:///C:/Users/Artya/AppData/Local/Packages/oice_16_974fa576_32c1d314_23e8/AC/Temp/msohtmlclip1/01/clip_themedata.thmx">
+href="file:///C:/Users/Artya/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
 <link rel=colorSchemeMapping
-href="file:///C:/Users/Artya/AppData/Local/Packages/oice_16_974fa576_32c1d314_23e8/AC/Temp/msohtmlclip1/01/clip_colorschememapping.xml">
+href="file:///C:/Users/Artya/AppData/Local/Temp/msohtmlclip1/01/clip_colorschememapping.xml">
 <!--[if gte mso 9]><xml>
  <w:WordDocument>
   <w:View>Normal</w:View>
@@ -198,8 +187,8 @@ href="file:///C:/Users/Artya/AppData/Local/Packages/oice_16_974fa576_32c1d314_23
    Name="Signature"/>
   <w:LsdException Locked="false" Priority="1" SemiHidden="true"
    UnhideWhenUsed="true" Name="Default Paragraph Font"/>
-  <w:LsdException Locked="false" Priority="0" SemiHidden="true"
-   UnhideWhenUsed="true" Name="Body Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Body Text Indent"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
@@ -705,8 +694,7 @@ h2
 	font-weight:bold;
 	font-style:italic;}
 p
-	{mso-style-noshow:yes;
-	mso-style-priority:99;
+	{mso-style-priority:99;
 	mso-margin-top-alt:auto;
 	margin-right:0in;
 	mso-margin-bottom-alt:auto;
@@ -1044,15 +1032,8 @@ style='mso-list:Ignore'>–<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbs
 </span></span></span><![endif]><span lang=RU>Кроссплатформенность ограничена
 Windows (используются команды консоли cls и pause).<o:p></o:p></span></p>
 
-<h1><span lang=RU>7. Модульная схема проекта<o:p></o:p></span></h1>
-
-<p class=MsoNormal align=center style='margin-top:3.0pt;margin-right:0in;
-margin-bottom:2.0pt;margin-left:0in;text-align:center;page-break-after:avoid'><span
-lang=RU style='mso-no-proof:yes'></span><span lang=RU><o:p></o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-bottom:7.0pt;text-align:center'><span
-lang=RU style='font-size:12.0pt'>Рисунок 1 — Модульная схема проекта</span><span
-lang=RU><o:p></o:p></span></p>
+<h1><span lang=RU>7. Модульная схема проекта</span><span style='mso-ansi-language:
+#2000'><o:p></o:p></span></h1>
 
 <p class=MsoNormal style='margin-bottom:1.5pt;text-align:justify;line-height:
 108%'><b><span lang=RU>main.cpp</span></b><span lang=RU> — точка входа:
@@ -1097,7 +1078,8 @@ PB-11 | Улучшить графику   (цвета, символы) | В оч
 анимации и кодировки в консоли Windows остаётся за тестировщиками.</span><span
 lang=RU><o:p></o:p></span></p>
 
-<h1><span lang=RU>14. Анализ продукта и решение<o:p></o:p></span></h1>
+<h1><span lang=RU>1</span><span style='mso-ansi-language:#2000'>3</span><span
+lang=RU>. Анализ продукта и решение<o:p></o:p></span></h1>
 
 <p class=MsoNormal style='margin-bottom:4.0pt;text-align:justify;line-height:
 108%'><b><span lang=RU>Сильные стороны: </span></b><span lang=RU>работают все
@@ -1141,7 +1123,8 @@ style='mso-list:Ignore'>–<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbs
 Причина: основная функциональность работает, а найденные дефекты исправляются
 небольшими изменениями в Sprint 2 (PB-08 – PB-10).<o:p></o:p></span></p>
 
-<h1><span lang=RU>15. Модули проекта<o:p></o:p></span></h1>
+<h1><span lang=RU>1</span><span style='mso-ansi-language:#2000'>4</span><span
+lang=RU>. Модули проекта<o:p></o:p></span></h1>
 
 <h2><span lang=RU>Модуль ядра и исполняемый модуль (Player.h, main.cpp)<o:p></o:p></span></h2>
 
@@ -1166,16 +1149,6 @@ lang=RU><span style='mso-list:Ignore'>–<span style='font:7.0pt "Times New Roma
 line-height:108%'>m-02: Как Игрок, я хочу выбирать игру в меню и смотреть
 статистику, чтобы управлять игрой.</span><span lang=RU><o:p></o:p></span></p>
 
-<p><span lang=RU style='mso-no-proof:yes'></span><span lang=RU><o:p></o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-top:3.0pt;margin-right:0in;
-margin-bottom:2.0pt;margin-left:0in;text-align:center;page-break-after:avoid'><span
-lang=RU><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-bottom:7.0pt;text-align:center'><span
-lang=RU style='font-size:12.0pt'>Рисунок 3 — Блок-схема функции main</span><span
-lang=RU><o:p></o:p></span></p>
-
 <h2><span lang=RU>Модуль сохранений (SaveManager)<o:p></o:p></span></h2>
 
 <p class=MsoNormal style='margin-bottom:2.0pt;line-height:108%;page-break-after:
@@ -1197,18 +1170,6 @@ lang=RU><span style='mso-list:Ignore'>–<span style='font:7.0pt "Times New Roma
 </span></span></span><![endif]><span lang=RU style='font-size:12.0pt;
 line-height:108%'>s-02: Как Игрок, я хочу, чтобы при отсутствии файла игра
 предлагала создать нового игрока.</span><span lang=RU><o:p></o:p></span></p>
-
-<p><span lang=RU style='mso-no-proof:yes'></span><span lang=RU><o:p></o:p></span></p>
-
-<p><span lang=RU style='mso-no-proof:yes'></span><span lang=RU><o:p></o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-top:3.0pt;margin-right:0in;
-margin-bottom:2.0pt;margin-left:0in;text-align:center;page-break-after:avoid'><span
-lang=RU><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-bottom:7.0pt;text-align:center'><span
-lang=RU style='font-size:12.0pt'>Рисунок 4 — Блок-схемы savePlayerData и
-loadPlayerData</span><span lang=RU><o:p></o:p></span></p>
 
 <h2><span lang=RU>Орёл или решка (CoinFlip)<o:p></o:p></span></h2>
 
@@ -1232,16 +1193,6 @@ lang=RU><span style='mso-list:Ignore'>–<span style='font:7.0pt "Times New Roma
 line-height:108%'>k-02: Как Игрок, я хочу получать удвоенную ставку при
 угадывании, чтобы выигрывать.</span><span lang=RU><o:p></o:p></span></p>
 
-<p><span lang=RU style='mso-no-proof:yes'></span><span lang=RU><o:p></o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-top:3.0pt;margin-right:0in;
-margin-bottom:2.0pt;margin-left:0in;text-align:center;page-break-after:avoid'><span
-lang=RU><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-bottom:7.0pt;text-align:center'><span
-lang=RU style='font-size:12.0pt'>Рисунок 5 — Блок-схема раунда «Орёл или решка»</span><span
-lang=RU><o:p></o:p></span></p>
-
 <h2><span lang=RU>Кости (Dice)<o:p></o:p></span></h2>
 
 <p class=MsoNormal style='margin-bottom:2.0pt;line-height:108%;page-break-after:
@@ -1263,16 +1214,6 @@ lang=RU><span style='mso-list:Ignore'>–<span style='font:7.0pt "Times New Roma
 </span></span></span><![endif]><span lang=RU style='font-size:12.0pt;
 line-height:108%'>d-02: Как Игрок, я хочу, чтобы при ничьей ставка
 возвращалась.</span><span lang=RU><o:p></o:p></span></p>
-
-<p><span lang=RU style='mso-no-proof:yes'></span><span lang=RU><o:p></o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-top:3.0pt;margin-right:0in;
-margin-bottom:2.0pt;margin-left:0in;text-align:center;page-break-after:avoid'><span
-lang=RU><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-bottom:7.0pt;text-align:center'><span
-lang=RU style='font-size:12.0pt'>Рисунок 6 — Блок-схема раунда «Кости»</span><span
-lang=RU><o:p></o:p></span></p>
 
 <h2><span lang=RU>Рулетка (Roulette)<o:p></o:p></span></h2>
 
@@ -1297,16 +1238,6 @@ lang=RU><span style='mso-list:Ignore'>–<span style='font:7.0pt "Times New Roma
 line-height:108%'>r-02: Как Игрок, я хочу знать, что при выпадении 0 ставки на
 цвет, чёт/нечёт и дюжину проигрывают.</span><span lang=RU><o:p></o:p></span></p>
 
-<p><span lang=RU style='mso-no-proof:yes'></span><span lang=RU><o:p></o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-top:3.0pt;margin-right:0in;
-margin-bottom:2.0pt;margin-left:0in;text-align:center;page-break-after:avoid'><span
-lang=RU><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-bottom:7.0pt;text-align:center'><span
-lang=RU style='font-size:12.0pt'>Рисунок 7 — Блок-схема раунда «Рулетка»</span><span
-lang=RU><o:p></o:p></span></p>
-
 <h2><span lang=RU>Блэкджек (Blackjack)<o:p></o:p></span></h2>
 
 <p class=MsoNormal style='margin-bottom:2.0pt;line-height:108%;page-break-after:
@@ -1329,16 +1260,6 @@ lang=RU><span style='mso-list:Ignore'>–<span style='font:7.0pt "Times New Roma
 </span></span></span><![endif]><span lang=RU style='font-size:12.0pt;
 line-height:108%'>b-02: Как Игрок, я хочу, чтобы туз считался за 11 или 1,
 чтобы не проигрывать зря.</span><span lang=RU><o:p></o:p></span></p>
-
-<p><span lang=RU style='mso-no-proof:yes'></span><span lang=RU><o:p></o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-top:3.0pt;margin-right:0in;
-margin-bottom:2.0pt;margin-left:0in;text-align:center;page-break-after:avoid'><span
-lang=RU><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-bottom:7.0pt;text-align:center'><span
-lang=RU style='font-size:12.0pt'>Рисунок 8 — Блок-схема раунда «Блэкджек»</span><span
-lang=RU><o:p></o:p></span></p>
 
 <h2><span lang=RU>Скачки (HorseRacing)<o:p></o:p></span></h2>
 
@@ -1363,21 +1284,7 @@ lang=RU><span style='mso-list:Ignore'>–<span style='font:7.0pt "Times New Roma
 line-height:108%'>h-02: Как Игрок, я хочу получать утроенную ставку при победе
 моей лошади.</span><span lang=RU><o:p></o:p></span></p>
 
-<p style='margin-left:27.0pt;text-indent:-15.0pt;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-lang=RU><span style='mso-list:Ignore'>–<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span lang=RU style='mso-no-proof:yes'></span><span lang=RU><o:p></o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-top:3.0pt;margin-right:0in;
-margin-bottom:2.0pt;margin-left:0in;text-align:center;page-break-after:avoid'><span
-lang=RU><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal align=center style='margin-bottom:7.0pt;text-align:center'><span
-lang=RU style='font-size:12.0pt'>Рисунок 9 — Блок-схема раунда «Скачки»</span><span
-lang=RU><o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-bottom:4.0pt;text-align:justify;line-height:
-108%'><span lang=RU style='font-size:12.0pt;line-height:108%'>Тестирование
-каждого модуля описано в разделе 13.</span><span lang=RU><o:p></o:p></span></p>
+<p style='margin-left:27.0pt'><span lang=RU><o:p>&nbsp;</o:p></span></p>
 
 <!--EndFragment-->
 </body>
